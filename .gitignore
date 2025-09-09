@@ -1,0 +1,31 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.log
+*.sqlite3
+*.env
+.env.*
+
+# Virtual environments
+venv/
+ENV/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Model artifacts
+model/*.pkl
+model/*.joblib
+
+# CSV data
+data/*.csv
+
+# IDEs
+.idea/
+.vscode/
